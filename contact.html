@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Policaro Performance</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">POLICARO <span>PERFORMANCE</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="contact.html" class="nav-cta">Work With Us</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero page-hero--short">
+  <div class="page-hero-bg"></div>
+  <div class="container">
+    <div class="eyebrow">Contact</div>
+    <h1>Let's talk about<br>your <em>program.</em></h1>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-left">
+        <div class="eyebrow">Get In Touch</div>
+        <h2>One conversation.<br>No obligation.</h2>
+        <p>The first step is a 15-minute call to understand your program, your athletes, and whether Policaro Performance is the right fit. No pitch — just an honest conversation about what collegiate-grade athletic development could look like for your team.</p>
+
+        <div class="contact-options">
+          <div class="contact-option">
+            <div class="co-label">Book a call</div>
+            <div class="co-val">Schedule a 15-minute intro call directly</div>
+            <a href="#form" class="btn-primary" style="margin-top: 0.75rem; display: inline-block;">Use the form &darr;</a>
+          </div>
+          <div class="contact-option">
+            <div class="co-label">Download the one-pager</div>
+            <div class="co-val">Get the full overview to share with your staff or club director</div>
+            <a href="policaro_performance.pdf" class="btn-ghost" style="margin-top: 0.75rem; display: inline-block;" download>Download PDF</a>
+          </div>
+        </div>
+
+        <div class="who-reach">
+          <div class="eyebrow" style="margin-top: 2.5rem;">Who should reach out</div>
+          <ul class="reach-list">
+            <li>Club soccer organizations without a certified S&C coach</li>
+            <li>High school soccer programs looking to close the athletic gap</li>
+            <li>Club directors ready to differentiate on athlete development</li>
+            <li>Coaches who want a system their staff can actually run</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="contact-right" id="form">
+        <div class="form-card">
+          <h3>Start the conversation</h3>
+          <p class="form-sub">Fill this out and Giovanni will be in touch within 24 hours.</p>
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/xlgznnjn" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First name</label>
+                <input type="text" name="first_name" placeholder="Giovanni" required>
+              </div>
+              <div class="form-group">
+                <label>Last name</label>
+                <input type="text" name="last_name" placeholder="Policaro" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="coach@yourprogram.com" required>
+            </div>
+            <div class="form-group">
+              <label>Organization / Program</label>
+              <input type="text" name="organization" placeholder="Club name or school" required>
+            </div>
+            <div class="form-group">
+              <label>What best describes you?</label>
+              <select name="role" required>
+                <option value="" disabled selected>Select one</option>
+                <option>Club soccer director</option>
+                <option>High school soccer coach</option>
+                <option>Parent / athlete</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Athlete age group</label>
+              <select name="age_group">
+                <option value="" disabled selected>Select one</option>
+                <option>Ages 12–14</option>
+                <option>Ages 15–17</option>
+                <option>Both</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Tell us about your program</label>
+              <textarea name="message" rows="4" placeholder="How many athletes, what's your current off-season setup, what's the biggest gap you're trying to close..."></textarea>
+            </div>
+            <!-- Honeypot spam filter -->
+            <input type="text" name="_gotcha" style="display:none">
+            <input type="hidden" name="_subject" value="New inquiry — Policaro Performance">
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">&#10003;</div>
+            <h4>Message sent.</h4>
+            <p>Giovanni will be in touch within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">POLICARO <span>PERFORMANCE</span></div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-copy">&copy; 2026 Policaro Performance &bull; Giovanni Policaro</div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
